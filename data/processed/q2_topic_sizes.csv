@@ -1,0 +1,10 @@
+topic,share,top_terms,nmf_topics
+"Bank accounts, cards & money transfers",0.18015151515151515,"card, bank, credit card, money, did, customer, check, received",1
+Unauthorized inquiries & fraudulent accounts,0.1666969696969697,"credit report, inquiries, accounts, inquiry, removed, remove, fraudulent, hard",1
+Mortgage & loan payments,0.16024242424242424,"loan, mortgage, home, pay, loans, payments, payment, modification",1
+FCRA violations & inaccurate reporting,0.13968181818181818,"reporting, information, fcra, credit reporting, act, fair, violation, inaccurate",1
+Debt collection & debt validation,0.13166666666666665,"debt, collection, company, collect, owe, collection agency, validation, letter",1
+Template letters (copy-pasted legal text),0.08345454545454545,"section states, section, states, violated rights, furnish account, account written, states consumer, states right",7
+Late payments in credit history,0.07243939393939394,"late, payment, payments, late payment, late payments, paid, balance, reported",1
+Identity theft,0.06545454545454546,"theft, identity, identity theft, victim, victim identity, fraudulent, block, theft report",1
+Unassigned,0.00021212121212121213,,0

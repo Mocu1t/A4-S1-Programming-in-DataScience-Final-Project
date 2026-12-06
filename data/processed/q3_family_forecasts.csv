@@ -1,0 +1,6 @@
+family,best_model,MAPE_%,next_12_months
+Credit reporting,holt_winters,15.6,8478914
+Debt collection,sarima,14.7,310566
+Mortgage,holt_winters,16.0,31872
+Credit & prepaid card,holt_winters,6.3,92291
+Bank account,sarima,18.4,98171

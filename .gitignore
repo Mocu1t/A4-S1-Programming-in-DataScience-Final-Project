@@ -1,0 +1,10 @@
+# Raw CFPB export (~1 GB) is downloaded by the notebook, too large for GitHub
+data/raw/
+# Python / Jupyter clutter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+# Course brief from the instructor (not a project output)
+Final_project.pdf
+# Team notes for the oral (kept local)
+Couder_preparation_oral.docx
